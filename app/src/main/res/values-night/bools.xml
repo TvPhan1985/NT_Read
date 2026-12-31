@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Light icons, because the night surface is nearly black.
+
+     Why this is a resource and not a night theme is in values/bools.xml.
+-->
+<resources>
+    <bool name="gander_light_status_bar">false</bool>
+</resources>
